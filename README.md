@@ -19,6 +19,7 @@
 
 ## 👨‍💻 About Me
 
+```python
 class Harsh:
     def __init__(self):
         self.role      = "Final-Year B.E. CSE Student @ GTU"
@@ -27,6 +28,7 @@ class Harsh:
         self.currently = "Learning Feature Engineering & Deployment"
         self.goal      = "Become a Machine Learning Engineer"
         self.open_to   = "Data Science / ML Internships"
+```
 
 - 🎓 B.E. Computer Science & Engineering, **Gujarat Technological University (GTU)**
 - 🤖 Built **3 end-to-end ML applications** across healthcare, education and sports analytics

@@ -19,16 +19,14 @@
 
 ## 👨‍💻 About Me
 
-```python
-class Harsh:
-    def __init__(self):
-        self.role      = "Final-Year B.E. CSE Student @ GTU"
-        self.cgpa      = 8.0
-        self.focus     = ["Machine Learning", "Data Analysis", "Model Deployment"]
-        self.currently = "Learning Feature Engineering & Deployment"
-        self.goal      = "Become a Machine Learning Engineer"
-        self.open_to   = "Data Science / ML Internships"
-```
+| | |
+|---|---|
+| 🎓 **Role** | Final-Year B.E. CSE Student @ GTU |
+| 📊 **CGPA** | 8.0 |
+| 🎯 **Focus** | Machine Learning, Data Analysis, Model Deployment |
+| 🌱 **Currently Learning** | Feature Engineering & Deployment |
+| 🚀 **Goal** | Become a Machine Learning Engineer |
+| 💼 **Open To** | Data Science / ML Internships |
 
 - 🎓 B.E. Computer Science & Engineering, **Gujarat Technological University (GTU)**
 - 🤖 Built **3 end-to-end ML applications** across healthcare, education and sports analytics
